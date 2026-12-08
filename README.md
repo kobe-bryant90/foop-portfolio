@@ -1,6 +1,6 @@
 # Tobi Chris John Entero: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> Senior High School Student who took on Java for a change
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Tobi**. I am a Senior High School Student who is currently taking up Pre-Computer Science. In my future college years, I aspire to become a data scientist, hopefully with the skills and knowledge I've gained in this year of coding.
 
 ---
 
@@ -42,16 +42,14 @@ Before this strand, I thought programming was ...
 Now, programming for me is ...
 
 ### The program I'm proudest of
-...
+I am proudest of the single program I've done for Classes and Objects. It helped me figure out how to connect multiple .java files into one Main file and paved the way for my full understanding of how Object-Oriented Programming in Java actually worked. 
 
 ### The program that almost made me give up
-...
+Although the singular program in Inheritance, just after Classes and Objects, made me struggle the most, as it challenged my previous belief in Object-Oriented Programming, and it took me a while to change that belief, refine my understanding, and then finish up the program.
 
 ---
 
 ## What I Learned in Each Topic
-
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
 - **What I learned:** ...
@@ -83,10 +81,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+It 100% did help me decide. Throughout my journey here, I discovered that I am more used to working in this type of environment, and from the activities I've done here, I hope to continue that.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+It's okay if you can't find out what course or direction you truly like. I can relate, as I questioned myself many times before taking on Pre-Computer Science. Sometimes, you just have to go and let the positives of each decision speak for themselves.
