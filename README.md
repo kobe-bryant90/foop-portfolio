@@ -38,8 +38,8 @@ Hi! I'm **Tobi**. I am a Senior High School Student who is currently taking up P
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was on a level that was inaccessible to one who simply didn't have the skills. My thoughts about this strand were that if they simply didn't have the skills and intellect, they wouldn't be able to pursue it.
+Now, programming for me is something that anyone can be called to. For me, one who at first thought programming was inaccessible, I have found that programming is something that I should pursue. Even if I don't fully grasp a particular concept or method, I would simply **practice and practice.** that's how I pushed through this strand, and that's how one should push through what they believe is their calling.
 
 ### The program I'm proudest of
 I am proudest of the single program I've done for Classes and Objects. It helped me figure out how to connect multiple .java files into one Main file and paved the way for my full understanding of how Object-Oriented Programming in Java actually worked. 
@@ -52,27 +52,27 @@ Although the singular program in Inheritance, just after Classes and Objects, ma
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** This is where I got my first true experience in Java. I learned how to write a Hello World, declare **basic variables**, **Java arithmetic**, and how to do **User Input.**
+- **What was hard, and what helped:** I remember struggling with how to do [User Input](105-User-Input). It was my first real introduction to how object declarations worked. Thanks to some bit of research into how objects work, I was able to get through it, and this definitely helped for my next programs.
+- **My best program here:** [Samal Day Trip Budget](108-Samal-Day-Trip-Budget)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned about many things here: namely print formatting, and most especially **control structures.** These helped me a lot through my next few programs.
+- **What was hard, and what helped:** I struggled most with the [Classroom Seat Plan](213-Classroom-Seat-Plan). It was my first time being introduced to nested control structures, and what definitely helped me through this program was my quick understanding of how for loops worked.
+- **My best program here:** [Classroom Seat Plan](213-Classroom-Seat-Plan)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** This was where I started to use multiple methods and arrays. While not much was given to me in terms of practice, I was able to understand how things worked quickly.
+- **What was hard, and what helped:** The [Hands-On Activity](301-Hands-On-Activity). It was a bit of a curveball figuring out how to assign values to the correct array position, but simply remembering that arrays started with the position 0 helped the most.
+- **My best program here:** [Grade Classification](302-Grade-Classification)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** I learned how Java does **object-oriented programming**, alongside how to connect multiple Java files into one Main.
+- **What was hard, and what helped:** There was only [one activity](401-School-Coop-Item) in the topic, though I still found it hard to execute. Mainly because of connecting the class to the Main file. I managed to figure out how to connect them, and they definitely helped with understanding the next and final topic.
+- **My best program here:** [School Coop Item](401-School-Coop-Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
+- **What I learned:** How objects can inherit from classes, and by extension, how object-oriented programming works.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](05-Inheritance)
 
