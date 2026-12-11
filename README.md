@@ -1,6 +1,6 @@
 # Tobi Chris John Entero: FOOP Portfolio
 
-> Senior High School Student who took on Java for a change
+> Senior High School Student who took up coding first-hand
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **Tobi**. I am a Senior High School Student who is currently taking up Pre-Computer Science. In my future college years, I aspire to become a data scientist, hopefully with the skills and knowledge I've gained in this year of coding.
+Hi! I'm **Tobi**. I am a Senior High School Student who is currently taking up Pre-Computer Science. In my future college years, I aim to become a data scientist, building on the coding skills and knowledge I've gained this year.
 
 ---
 
@@ -62,7 +62,7 @@ Although the singular program in Inheritance, just after Classes and Objects, ma
 - **My best program here:** [Classroom Seat Plan](02-Control-Structures/213-Classroom-Seat-Plan)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** This was where I started to use multiple methods and arrays. While not much was given to me in terms of practice, I was able to understand how things worked quickly.
+- **What I learned:** This was where I started to use multiple **methods and arrays.** While not much was given to me in terms of practice, I was able to understand how things worked quickly.
 - **What was hard, and what helped:** The [Hands-On Activity](03-Methods-and-Arrays/301-Hands-On-Activity). It was a bit of a curveball figuring out how to assign values to the correct array position, but simply remembering that arrays started with the position 0 helped the most.
 - **My best program here:** [Grade Classification](03-Methods-and-Arrays/302-Grade-Classification)
 
@@ -72,7 +72,7 @@ Although the singular program in Inheritance, just after Classes and Objects, ma
 - **My best program here:** [School Coop Item](04-Classes-and-Objects/401-School-Coop-Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** How objects can inherit from classes, and by extension, how object-oriented programming works.
+- **What I learned:** How objects can **inherit** from classes, and by extension, how **object-oriented programming** works.
 - **What was hard, and what helped:** Again, there was only [one activity](05-Inheritance/501-School-Coop-Item) in the topic, and like Classes and Objects, I found it hard to execute because of connecting multiple Java files at once. Though, understanding the concept of how inheritance itself worked out for me.
 - **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/501-School-Coop-Item)
 
