@@ -53,28 +53,28 @@ Although the singular program in Inheritance, just after Classes and Objects, ma
 
 ### Topic 1: Java Basics
 - **What I learned:** This is where I got my first true experience in Java. I learned how to write a Hello World, declare **basic variables**, **Java arithmetic**, and how to do **User Input.**
-- **What was hard, and what helped:** I remember struggling with how to do [User Input](105-User-Input). It was my first real introduction to how object declarations worked. Thanks to some bit of research into how objects work, I was able to get through it, and this definitely helped for my next programs.
-- **My best program here:** [Samal Day Trip Budget](108-Samal-Day-Trip-Budget)
+- **What was hard, and what helped:** I remember struggling with how to do [User Input](01-Java-Basics/105-User-Input). It was my first real introduction to how object declarations worked. Thanks to some bit of research into how objects work, I was able to get through it, and this definitely helped for my next programs.
+- **My best program here:** [Samal Day Trip Budget](01-Java-Basics/108-Samal-Day-Trip-Budget)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned about many things here: namely print formatting, and most especially **control structures.** These helped me a lot through my next few programs.
-- **What was hard, and what helped:** I struggled most with the [Classroom Seat Plan](213-Classroom-Seat-Plan). It was my first time being introduced to nested control structures, and what definitely helped me through this program was my quick understanding of how for loops worked.
-- **My best program here:** [Classroom Seat Plan](213-Classroom-Seat-Plan)
+- **What was hard, and what helped:** I struggled most with the [Classroom Seat Plan](02-Control-Structures/213-Classroom-Seat-Plan). It was my first time being introduced to nested control structures, and what definitely helped me through this program was my quick understanding of how for loops worked.
+- **My best program here:** [Classroom Seat Plan](02-Control-Structures/213-Classroom-Seat-Plan)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** This was where I started to use multiple methods and arrays. While not much was given to me in terms of practice, I was able to understand how things worked quickly.
-- **What was hard, and what helped:** The [Hands-On Activity](301-Hands-On-Activity). It was a bit of a curveball figuring out how to assign values to the correct array position, but simply remembering that arrays started with the position 0 helped the most.
-- **My best program here:** [Grade Classification](302-Grade-Classification)
+- **What was hard, and what helped:** The [Hands-On Activity](03-Methods-and-Arrays/301-Hands-On-Activity). It was a bit of a curveball figuring out how to assign values to the correct array position, but simply remembering that arrays started with the position 0 helped the most.
+- **My best program here:** [Grade Classification](03-Methods-and-Arrays/302-Grade-Classification)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how Java does **object-oriented programming**, alongside how to connect multiple Java files into one Main.
-- **What was hard, and what helped:** There was only [one activity](401-School-Coop-Item) in the topic, though I still found it hard to execute. Mainly because of connecting the class to the Main file. I managed to figure out how to connect them, and they definitely helped with understanding the next and final topic.
-- **My best program here:** [School Coop Item](401-School-Coop-Item)
+- **What was hard, and what helped:** There was only [one activity](04-Classes-and-Objects/401-School-Coop-Item) in the topic, though I still found it hard to execute. Mainly because of connecting the class to the Main file. I managed to figure out how to connect them, and they definitely helped with understanding the next and final topic.
+- **My best program here:** [School Coop Item](04-Classes-and-Objects/401-School-Coop-Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** How objects can inherit from classes, and by extension, how object-oriented programming works.
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What was hard, and what helped:** Again, there was only [one activity](05-Inheritance/501-School-Coop-Item) in the topic, and like Classes and Objects, I found it hard to execute because of connecting multiple Java files at once. Though, understanding the concept of how inheritance itself worked out for me.
+- **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/501-School-Coop-Item)
 
 ---
 
@@ -84,4 +84,4 @@ Although the singular program in Inheritance, just after Classes and Objects, ma
 It 100% did help me decide. Throughout my journey here, I discovered that I am more used to working in this type of environment, and from the activities I've done here, I hope to continue that.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-It's okay if you can't find out what course or direction you truly like. I can relate, as I questioned myself many times before taking on Pre-Computer Science. Sometimes, you just have to go and let the positives of each decision speak for themselves.
+It's okay if you can't find out what course or direction you truly like. I can relate, as I questioned myself many times before taking on the course I am now in. Sometimes, you really have to tap in and experience it yourself to see what works for you.
